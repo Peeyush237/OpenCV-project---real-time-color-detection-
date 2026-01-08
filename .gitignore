@@ -13,9 +13,9 @@ ENV/
 .ipynb_checkpoints
 
 # Video files (optional - remove if you want to track them)
-*.mp4
-*.avi
-*.mov
+# *.mp4
+# *.avi
+# *.mov
 
 # IDE
 .vscode/
